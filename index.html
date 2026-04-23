@@ -39,7 +39,7 @@
 
         iframe {
             width: 100%;
-            height: 100%;
+            height: 100vh;
             border: none;
         }
     </style>
@@ -50,21 +50,17 @@
 <div class="container">
 
     <!-- MENU -->
-   <div class="menu">
-    <h2>Menu</h2>
+    <div class="menu">
+        <h2>Menu</h2>
+        <a href="home.html" target="frame">Home</a>
+        <a href="hobby.html" target="frame">Hobby</a>
+        <a href="pendidikan.html" target="frame">Pendidikan</a>
+        <a href="kontak.html" target="frame">Kontak</a>
+    </div>
 
-    <a href="home.html" target="frame">Home</a>
-    <a href="hobby.html" target="frame">Hobby</a>
-    <a href="pendidikan.html" target="frame">Pendidikan</a>
-    <a href="kontak.html" target="frame">Kontak</a>
-</div>
-
-<div class="content">
-    <iframe name="frame" src="home.html"></iframe>
-</div>
     <!-- KONTEN -->
     <div class="content">
-        <iframe name="frame"></iframe>
+        <iframe name="frame" src="home.html"></iframe>
     </div>
 
 </div>
